@@ -5,7 +5,7 @@ source "https://rubygems.org"
 # gem 'devise-jwt'
 source "https://rubygems.org"
 
-gem 'redis', '~> 4.0'
+gem 'redis', '~> 5.4'
 gem "rails", "~> 8.0.3"
 # Use sqlite3 as the database for Active Record
 gem "sqlite3", ">= 2.1"
