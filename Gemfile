@@ -2,6 +2,10 @@ gem 'devise-jwt'
 source "https://rubygems.org"
 
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
+# gem 'devise-jwt'
+source "https://rubygems.org"
+
+gem 'redis', '~> 4.0'
 gem "rails", "~> 8.0.3"
 # Use sqlite3 as the database for Active Record
 gem "sqlite3", ">= 2.1"
@@ -43,5 +47,3 @@ group :development, :test do
   # Omakase Ruby styling [https://github.com/rails/rubocop-rails-omakase/]
   gem "rubocop-rails-omakase", require: false
 end
-
-gem "devise", "~> 4.9"
