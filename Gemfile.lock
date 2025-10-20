@@ -206,7 +206,7 @@ GEM
       date
       stringio
     public_suffix (6.0.2)
-    puma (7.0.4)
+    puma (7.1.0)
       nio4r (~> 2.0)
     raabro (1.4.0)
     racc (1.8.1)
@@ -256,6 +256,7 @@ GEM
     rdoc (6.14.2)
       erb
       psych (>= 4.0.0)
+    redis (4.8.1)
     regexp_parser (2.11.3)
     reline (0.6.2)
       io-console (~> 0.5)
@@ -380,12 +381,12 @@ PLATFORMS
 DEPENDENCIES
   brakeman
   debug
-  devise (~> 4.9)
   devise-jwt
   kamal
   puma (>= 5.0)
   rack-cors
   rails (~> 8.0.3)
+  redis (~> 4.0)
   rswag
   rubocop-rails-omakase
   solid_cache
