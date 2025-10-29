@@ -6,7 +6,7 @@ source "https://rubygems.org"
 source "https://rubygems.org"
 
 gem 'redis', '~> 4.0'
-gem "rails", "~> 8.0.3"
+gem "rails", "~> 8.0.4"
 # Use sqlite3 as the database for Active Record
 gem "sqlite3", ">= 2.1"
 # Use the Puma web server [https://github.com/puma/puma]
